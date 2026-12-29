@@ -1,0 +1,20 @@
+# API keys and secrets
+.env
+.streamlit/secrets.toml
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+
+# Generated customer tickets
+data/tickets.json
+
+# Editor settings
+.vscode/

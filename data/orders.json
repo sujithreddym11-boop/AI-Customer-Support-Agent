@@ -1,0 +1,32 @@
+{
+    "ORD1001": {
+        "product": "Dell Laptop",
+        "order_status": "Shipped",
+        "estimated_delivery": "Within 2 business days",
+        "refund_status": "Not requested"
+    },
+    "ORD1002": {
+        "product": "Wireless Headphones",
+        "order_status": "Delivered",
+        "estimated_delivery": "Already delivered",
+        "refund_status": "Refund approved"
+    },
+    "ORD1003": {
+        "product": "Samsung Smartphone",
+        "order_status": "Processing",
+        "estimated_delivery": "Within 5 business days",
+        "refund_status": "Not requested"
+    },
+    "ORD1004": {
+        "product": "Mechanical Keyboard",
+        "order_status": "Returned",
+        "estimated_delivery": "Not applicable",
+        "refund_status": "Refund completed"
+    },
+    "ORD1005": {
+        "product": "Computer Monitor",
+        "order_status": "Cancelled",
+        "estimated_delivery": "Not applicable",
+        "refund_status": "Refund initiated"
+    }
+}
